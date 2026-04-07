@@ -20,7 +20,7 @@
 |------|----------|
 | **Klasik ML** | Denetimli / denetimsiz öğrenme, özellik mühendisliği, model seçimi ve değerlendirme |
 | **Derin öğrenme** | Sinir ağları, geri yayılım, düzenlileştirme, optimizasyon |
-| **Uygulamalar** | Bilgisayarlı görü, doğal dil işleme, zaman serisi (ilgi alanınıza göre düzenleyin) |
+| **Uygulamalar** | Bilgisayarlı görü, doğal dil işleme, zaman serisi |
 
 ### Araçlar ve ekosistem
 
